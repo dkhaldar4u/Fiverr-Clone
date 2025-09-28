@@ -86,7 +86,7 @@ The Fiverr Clone App is currently in a completed state.
 Many thanks to the React development communities.
 
 ## Contact
-Created by Abeer Ahmed [LinkedIn profile](https://www.linkedin.com/in/abeerwebdev/) - feel free to contact me.
+Created by DK Haldar [Join my Community](https://www.facebook.com/royal.deep4u/) - feel free to contact me.
 
 
 
